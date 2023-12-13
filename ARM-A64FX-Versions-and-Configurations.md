@@ -1,5 +1,5 @@
-TVM version: 0.13.0
-NUMEXPR_MAX_THREADS: export NUMEXPR_MAX_THREADS=$(nproc)
+TVM version:` 0.13.0`  
+NUMEXPR_MAX_THREADS: `export NUMEXPR_MAX_THREADS=$(nproc)`  
 
 Modules Loaded:
 ---------------
